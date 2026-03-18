@@ -63,9 +63,12 @@ ROSPug 被设计为一个拥有无限可能的平台。
 
 ## 官方资源
 
-### 文档
+### 幻尔科技官方
+
+- **官方网站**: [https://www.hiwonder.com/](https://www.hiwonder.com/)
+- **产品页面**: [https://www.hiwonder.com/products/jetarm](https://www.hiwonder.com/products/jetarm)
+- **官方文档**: [https://docs.hiwonder.com/projects/JetArm/en/latest/](https://docs.hiwonder.com/projects/JetArm/en/latest/)
 - **技术支持**: support@hiwonder.com
-- **GitHub Issues**: 报告问题和建议功能
 
 ## 快速开始
 

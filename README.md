@@ -63,9 +63,12 @@ ROSPug is designed as a platform of infinite possibilities.
 
 ## Official Resources
 
-### Documentation
+### Official Hiwonder
+
+- **Official Website**: [https://www.hiwonder.com/](https://www.hiwonder.com/)
+- **Product Page**: [https://www.hiwonder.com/products/jetarm](https://www.hiwonder.com/products/jetarm)
+- **Official Documentation**: [https://docs.hiwonder.com/projects/JetArm/en/latest/](https://docs.hiwonder.com/projects/JetArm/en/latest/)
 - **Technical Support**: support@hiwonder.com
-- **GitHub Issues**: Report bugs and request features
 
 ## Getting Started
 
