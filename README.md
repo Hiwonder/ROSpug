@@ -53,13 +53,13 @@ ROSPug is designed as a platform of infinite possibilities.
 *Videos coming soon...*
 
 ### Main Tutorials
-- **ROSPug Quadruped Robot: Complete Overview**: [Watch](https://www.youtube.com/watch?v=[Insert Link Here])
-- **Getting Started with ROSPug**: [Watch](https://www.youtube.com/watch?v=[Insert Link Here])
+- **ROSPug Quadruped Robot: Complete Overview**: [Watch]()
+- **Getting Started with ROSPug**: [Watch]()
 
 ### Featured Demonstrations
-- **ROSPug Self-Balancing Demo**: [Watch](https://www.youtube.com/shorts/[Insert Link Here])
-- **Vision-Based Object Tracking**: [Watch](https://www.youtube.com/shorts/[Insert Link Here])
-- **SLAM Navigation Demo**: [Watch](https://www.youtube.com/shorts/[Insert Link Here])
+- **ROSPug Self-Balancing Demo**: [Watch]()
+- **Vision-Based Object Tracking**: [Watch]()
+- **SLAM Navigation Demo**: [Watch]()
 
 ## Official Resources
 

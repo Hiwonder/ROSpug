@@ -53,13 +53,13 @@ ROSPug 被设计为一个拥有无限可能的平台。
 *视频创作中...*
 
 ### 主要教程
-- **ROSPug 四足机器人完整概述**：[观看](https://www.youtube.com/watch?v=[Insert Link Here])
-- **ROSPug 入门指南**：[观看](https://www.youtube.com/watch?v=[Insert Link Here])
+- **ROSPug 四足机器人完整概述**：[观看]()
+- **ROSPug 入门指南**：[观看]()
 
 ### 特色演示
-- **ROSPug 自主平衡演示**：[观看](https://www.youtube.com/shorts/[Insert Link Here])
-- **基于视觉的物体追踪**：[观看](https://www.youtube.com/shorts/[Insert Link Here])
-- **SLAM 导航演示**：[观看](https://www.youtube.com/shorts/[Insert Link Here])
+- **ROSPug 自主平衡演示**：[观看]()
+- **基于视觉的物体追踪**：[观看]()
+- **SLAM 导航演示**：[观看]()
 
 ## 官方资源
 
