@@ -120,4 +120,4 @@ roslaunch pug_description gazebo.launch
 
 ---
 
-**Hiwonder** - 赋能机器人教育创新
+**幻尔科技** - 赋能机器人教育创新
